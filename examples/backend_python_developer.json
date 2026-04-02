@@ -1,0 +1,252 @@
+{
+  "role": "Backend Python Developer",
+  "generated_at": "2026-04-02T12:46:28.801012",
+  "agent_1": {
+    "skill_map": {
+      "languages": [
+        {
+          "name": "Python",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "SQL",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "NoSQL",
+          "level": "будет плюсом",
+          "trend": "стабилен"
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "Django",
+          "level": "критично",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Flask",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "FastAPI",
+          "level": "будет плюсом",
+          "trend": "растёт"
+        }
+      ],
+      "infrastructure": [
+        {
+          "name": "Docker",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Kubernetes",
+          "level": "будет плюсом",
+          "trend": "растёт"
+        },
+        {
+          "name": "AWS",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Google Cloud",
+          "level": "будет плюсом",
+          "trend": "стабилен"
+        },
+        {
+          "name": "CI/CD",
+          "level": "важно",
+          "trend": "стабилен"
+        }
+      ],
+      "soft_skills": [
+        {
+          "name": "Коммуникабельность",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Умение работать в команде",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Проактивность",
+          "level": "будет плюсом",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Аналитическое мышление",
+          "level": "критично",
+          "trend": "стабилен"
+        }
+      ]
+    }
+  },
+  "agent_2": {
+    "salary_table": {
+      "junior_moscow": {
+        "min": 100,
+        "median": 150,
+        "max": 200
+      },
+      "middle_moscow": {
+        "min": 200,
+        "median": 250,
+        "max": 300
+      },
+      "senior_moscow": {
+        "min": 300,
+        "median": 400,
+        "max": 500
+      },
+      "junior_regions": {
+        "min": 80,
+        "median": 120,
+        "max": 160
+      },
+      "middle_regions": {
+        "min": 150,
+        "median": 200,
+        "max": 250
+      },
+      "senior_regions": {
+        "min": 250,
+        "median": 350,
+        "max": 450
+      },
+      "junior_remote_usd": {
+        "min": 1500,
+        "median": 2000,
+        "max": 2500
+      },
+      "middle_remote_usd": {
+        "min": 2500,
+        "median": 3500,
+        "max": 4500
+      },
+      "senior_remote_usd": {
+        "min": 4000,
+        "median": 5500,
+        "max": 7000
+      }
+    },
+    "top_employers": [
+      "Яндекс",
+      "Сбер",
+      "Тинькофф",
+      "Mail.ru Group",
+      "Rambler Group"
+    ],
+    "market_trend": "растущий",
+    "market_trend_reason": "Высокий спрос на разработчиков Python в связи с развитием AI и машинного обучения"
+  },
+  "agent_3": {
+    "learning_path": [
+      {
+        "name": "Фундамент",
+        "duration": "30 дней",
+        "topics": [
+          "Основы Python",
+          "Основы SQL",
+          "Введение в Django"
+        ],
+        "resources": [
+          {
+            "name": "Python Crash Course",
+            "type": "книга",
+            "link": "https://www.amazon.com/Python-Crash-Course-2nd-Edition/dp/1593279280"
+          },
+          {
+            "name": "SQL Essential Training",
+            "type": "видеокурс",
+            "link": "https://www.linkedin.com/learning/sql-essential-training-2"
+          }
+        ],
+        "milestone": "Освоение базовых концепций Python, SQL и Django"
+      },
+      {
+        "name": "Практика",
+        "duration": "30 дней",
+        "topics": [
+          "Работа с Django ORM",
+          "Проектирование баз данных",
+          "Основы NoSQL"
+        ],
+        "resources": [
+          {
+            "name": "Django REST Framework",
+            "type": "документация",
+            "link": "https://www.django-rest-framework.org/"
+          },
+          {
+            "name": "MongoDB University",
+            "type": "онлайн-курсы",
+            "link": "https://university.mongodb.com/"
+          }
+        ],
+        "milestone": "Создание простого веб-приложения с использованием Django и базы данных SQL"
+      },
+      {
+        "name": "Портфолио",
+        "duration": "30 дней",
+        "topics": [
+          "Разработка полноценного веб-приложения",
+          "Интеграция с NoSQL базой данных"
+        ],
+        "resources": [
+          {
+            "name": "GitHub",
+            "type": "платформа для хостинга проектов",
+            "link": "https://github.com/"
+          },
+          {
+            "name": "Heroku",
+            "type": "платформа для развертывания приложений",
+            "link": "https://www.heroku.com/"
+          }
+        ],
+        "milestone": "Развертывание веб-приложения на Heroku и добавление его в портфолио"
+      }
+    ],
+    "gap_analysis": {
+      "quick_wins": [
+        "Изучение основ Python и SQL",
+        "Ознакомление с Django"
+      ],
+      "long_term": [
+        "Глубокое изучение Django и Django REST Framework",
+        "Освоение NoSQL баз данных"
+      ]
+    },
+    "portfolio_project": {
+      "idea": "Разработка веб-приложения для управления задачами с использованием Django, SQL и MongoDB",
+      "skills_demonstrated": [
+        "Python",
+        "Django",
+        "SQL",
+        "NoSQL"
+      ]
+    }
+  },
+  "agent_4": {
+    "quality_score": 95,
+    "is_consistent": true,
+    "justification": "Отчёт содержит согласованную информацию о навыках, зарплатах и трендах. Разделы заполнены полностью, и логика изложения не содержит противоречий.",
+    "warnings": [
+      "Рекомендуется обновить данные через 3 месяца для актуальности.",
+      "Добавить анализ влияния уровня английского языка на трудоустройство и зарплаты."
+    ]
+  },
+  "logs": [
+    "Agent 1 completed successfully",
+    "Agent 2 completed successfully",
+    "Agent 3 completed successfully",
+    "Agent 4 completed successfully"
+  ]
+}

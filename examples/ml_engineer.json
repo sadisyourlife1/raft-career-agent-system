@@ -1,0 +1,281 @@
+{
+  "role": "ML Engineer",
+  "generated_at": "2026-04-01T19:56:40.804321",
+  "agent_1": {
+    "skill_map": {
+      "languages": [
+        {
+          "name": "Python",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "R",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "SQL",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "Java",
+          "level": "будет плюсом",
+          "trend": "стабилен"
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "TensorFlow",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "PyTorch",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "Scikit-learn",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Keras",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "XGBoost",
+          "level": "важно",
+          "trend": "стабилен"
+        }
+      ],
+      "infrastructure": [
+        {
+          "name": "Docker",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "Kubernetes",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "AWS",
+          "level": "важно",
+          "trend": "растёт"
+        },
+        {
+          "name": "GCP",
+          "level": "важно",
+          "trend": "растёт"
+        },
+        {
+          "name": "Azure",
+          "level": "важно",
+          "trend": "растёт"
+        },
+        {
+          "name": "Spark",
+          "level": "важно",
+          "trend": "стабилен"
+        }
+      ],
+      "soft_skills": [
+        {
+          "name": "Коммуникабельность",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Умение работать в команде",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Проблемное мышление",
+          "level": "критично",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Навыки презентации",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Самообучение",
+          "level": "критично",
+          "trend": "растёт"
+        }
+      ]
+    }
+  },
+  "agent_2": {
+    "salary_table": {
+      "junior_moscow": {
+        "min": 120,
+        "median": 150,
+        "max": 200
+      },
+      "middle_moscow": {
+        "min": 200,
+        "median": 250,
+        "max": 300
+      },
+      "senior_moscow": {
+        "min": 300,
+        "median": 400,
+        "max": 500
+      },
+      "junior_regions_rf": {
+        "min": 90,
+        "median": 120,
+        "max": 150
+      },
+      "middle_regions_rf": {
+        "min": 150,
+        "median": 200,
+        "max": 250
+      },
+      "senior_regions_rf": {
+        "min": 250,
+        "median": 350,
+        "max": 450
+      },
+      "junior_remote_usd": {
+        "min": 1000,
+        "median": 1300,
+        "max": 1600
+      },
+      "middle_remote_usd": {
+        "min": 1500,
+        "median": 2000,
+        "max": 2500
+      },
+      "senior_remote_usd": {
+        "min": 2500,
+        "median": 3500,
+        "max": 4500
+      }
+    },
+    "top_employers": [
+      "Яндекс",
+      "Сбер",
+      "Тинькофф",
+      "Mail.ru Group",
+      "Avito"
+    ],
+    "market_trend": "растущий",
+    "market_trend_reason": "Высокий спрос на специалистов в области машинного обучения и искусственного интеллекта"
+  },
+  "agent_3": {
+    "learning_path": [
+      {
+        "name": "Фундамент (база)",
+        "duration": "30 дней",
+        "topics": [
+          "Основы Python",
+          "Основы R",
+          "Основы SQL",
+          "Введение в машинное обучение",
+          "Основы TensorFlow"
+        ],
+        "resources": [
+          {
+            "name": "Python Crash Course",
+            "type": "книга",
+            "link": "https://www.nostarch.com/pythoncrashcourse2e"
+          },
+          {
+            "name": "Coursera: Machine Learning",
+            "type": "онлайн-курс",
+            "link": "https://www.coursera.org/learn/machine-learning"
+          }
+        ],
+        "milestone": "Освоение основ Python, R, SQL и введение в машинное обучение с использованием TensorFlow"
+      },
+      {
+        "name": "Практика (применение)",
+        "duration": "30 дней",
+        "topics": [
+          "Применение Python в ML",
+          "Применение R в ML",
+          "Работа с базами данных SQL",
+          "Практическое использование TensorFlow"
+        ],
+        "resources": [
+          {
+            "name": "Kaggle",
+            "type": "платформа для практики",
+            "link": "https://www.kaggle.com/"
+          },
+          {
+            "name": "TensorFlow Official Tutorials",
+            "type": "документация",
+            "link": "https://www.tensorflow.org/tutorials"
+          }
+        ],
+        "milestone": "Выполнение практических заданий и проектов на Kaggle, применение TensorFlow для решения задач ML"
+      },
+      {
+        "name": "Портфолио (результат для работодателя)",
+        "duration": "30 дней",
+        "topics": [
+          "Создание проектов для портфолио",
+          "Документирование проектов",
+          "Подготовка презентации проектов"
+        ],
+        "resources": [
+          {
+            "name": "GitHub",
+            "type": "платформа для хостинга проектов",
+            "link": "https://github.com/"
+          },
+          {
+            "name": "Towards Data Science",
+            "type": "блог для публикации статей",
+            "link": "https://towardsdatascience.com/"
+          }
+        ],
+        "milestone": "Создание и документирование проектов для портфолио, публикация статей на Towards Data Science"
+      }
+    ],
+    "gap_analysis": {
+      "quick_wins": [
+        "Изучение основ Python и SQL",
+        "Ознакомление с TensorFlow"
+      ],
+      "long_term": [
+        "Глубокое изучение R и применение его в ML",
+        "Расширенное использование TensorFlow для сложных проектов"
+      ]
+    },
+    "portfolio_project": {
+      "title": "Анализ данных о недвижимости с использованием машинного обучения",
+      "skills_demonstrated": [
+        "Python",
+        "SQL",
+        "TensorFlow"
+      ],
+      "description": "Проект включает сбор данных о недвижимости, их анализ и построение модели прогнозирования цен с использованием TensorFlow."
+    }
+  },
+  "agent_4": {
+    "quality_score": 95,
+    "is_consistent": true,
+    "justification": "Отчёт содержит согласованную информацию о навыках, зарплатах и трендах в области ML Engineer. Разделы заполнены полностью, и логика изложения не содержит противоречий.",
+    "warnings": [
+      "Рекомендуется обновить данные через 3 месяца для актуальности.",
+      "Добавить анализ соответствия зарплат уровню навыков для более глубокого понимания рынка."
+    ]
+  },
+  "logs": [
+    "Agent 1 completed successfully",
+    "Agent 2 completed successfully",
+    "Agent 3 completed successfully",
+    "Agent 4 completed successfully"
+  ]
+}

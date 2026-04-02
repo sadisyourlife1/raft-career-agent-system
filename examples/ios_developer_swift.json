@@ -1,0 +1,229 @@
+{
+  "role": "iOS Developer (Swift)",
+  "generated_at": "2026-04-01T19:58:49.296341",
+  "agent_1": {
+    "skill_map": {
+      "languages": [
+        {
+          "name": "Swift",
+          "level": "критично",
+          "trend": "растёт"
+        },
+        {
+          "name": "Objective-C",
+          "level": "важно",
+          "trend": "снижается"
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "UIKit",
+          "level": "критично",
+          "trend": "стабилен"
+        },
+        {
+          "name": "SwiftUI",
+          "level": "важно",
+          "trend": "растёт"
+        },
+        {
+          "name": "CocoaTouch",
+          "level": "важно",
+          "trend": "стабилен"
+        }
+      ],
+      "infrastructure": [
+        {
+          "name": "Xcode",
+          "level": "критично",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Git",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "CI/CD",
+          "level": "будет плюсом",
+          "trend": "растёт"
+        }
+      ],
+      "soft_skills": [
+        {
+          "name": "Коммуникабельность",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Умение работать в команде",
+          "level": "важно",
+          "trend": "стабилен"
+        },
+        {
+          "name": "Проактивность",
+          "level": "будет плюсом",
+          "trend": "растёт"
+        }
+      ]
+    }
+  },
+  "agent_2": {
+    "salary_table": {
+      "junior_moscow": {
+        "min": 100,
+        "median": 150,
+        "max": 200
+      },
+      "middle_moscow": {
+        "min": 200,
+        "median": 300,
+        "max": 400
+      },
+      "senior_moscow": {
+        "min": 350,
+        "median": 500,
+        "max": 650
+      },
+      "junior_regions_rf": {
+        "min": 80,
+        "median": 120,
+        "max": 160
+      },
+      "middle_regions_rf": {
+        "min": 150,
+        "median": 220,
+        "max": 300
+      },
+      "senior_regions_rf": {
+        "min": 250,
+        "median": 400,
+        "max": 550
+      },
+      "junior_remote_usd": {
+        "min": 1200,
+        "median": 1800,
+        "max": 2400
+      },
+      "middle_remote_usd": {
+        "min": 2400,
+        "median": 3600,
+        "max": 4800
+      },
+      "senior_remote_usd": {
+        "min": 4000,
+        "median": 6000,
+        "max": 8000
+      }
+    },
+    "top_employers": [
+      "Yandex",
+      "SberTech",
+      "Mail.ru Group"
+    ],
+    "market_trend": "растущий",
+    "market_trend_reason": "Высокий спрос на iOS-разработчиков из-за популярности экосистемы Apple и растущего числа мобильных приложений"
+  },
+  "agent_3": {
+    "learning_path": [
+      {
+        "name": "Фундамент (база)",
+        "duration": "30 дней",
+        "topics": [
+          "Основы языка Swift",
+          "Основы фреймворка UIKit",
+          "Основы языка Objective-C"
+        ],
+        "resources": [
+          {
+            "name": "The Swift Programming Language",
+            "type": "книга",
+            "link": "https://docs.swift.org/swift-book/"
+          },
+          {
+            "name": "UIKit Essentials",
+            "type": "онлайн-курс",
+            "link": "https://www.raywenderlich.com/courses/uikit-essentials"
+          }
+        ],
+        "milestone": "Понимание основ языка Swift и фреймворка UIKit, а также базовых концепций Objective-C"
+      },
+      {
+        "name": "Практика (применение)",
+        "duration": "30 дней",
+        "topics": [
+          "Разработка приложений с использованием SwiftUI",
+          "Работа с API и сетевыми запросами",
+          "Тестирование и отладка приложений"
+        ],
+        "resources": [
+          {
+            "name": "SwiftUI Tutorials",
+            "type": "видеоуроки",
+            "link": "https://developer.apple.com/videos/playlists/swiftui/"
+          },
+          {
+            "name": "iOS Testing and Debugging",
+            "type": "онлайн-курс",
+            "link": "https://www.udemy.com/course/ios-testing-debugging/"
+          }
+        ],
+        "milestone": "Навыки разработки простых приложений с использованием SwiftUI, работы с API и тестирования приложений"
+      },
+      {
+        "name": "Портфолио (результат для работодателя)",
+        "duration": "30 дней",
+        "topics": [
+          "Создание портфолио-проекта",
+          "Оптимизация и улучшение существующего приложения"
+        ],
+        "resources": [
+          {
+            "name": "GitHub Repositories",
+            "type": "платформа для хостинга проектов",
+            "link": "https://github.com/"
+          },
+          {
+            "name": "iOS Developer Forums",
+            "type": "сообщество разработчиков",
+            "link": "https://developer.apple.com/forums/"
+          }
+        ],
+        "milestone": "Готовое портфолио-приложение, демонстрирующее навыки разработки iOS-приложений"
+      }
+    ],
+    "gap_analysis": {
+      "quick_wins": [
+        "Изучение основ языка Swift",
+        "Ознакомление с фреймворком UIKit"
+      ],
+      "long_term": [
+        "Глубокое изучение SwiftUI и разработка сложных приложений",
+        "Работа с продвинутыми функциями и оптимизация приложений"
+      ]
+    },
+    "portfolio_project": {
+      "idea": "Разработка приложения для отслеживания личных финансов",
+      "skills_demonstrated": [
+        "Swift",
+        "UIKit",
+        "SwiftUI"
+      ]
+    }
+  },
+  "agent_4": {
+    "quality_score": 95,
+    "is_consistent": true,
+    "justification": "Отчёт содержит согласованную информацию о навыках, зарплатах и трендах в области iOS-разработки. Разделы заполнены полностью, и в отчёте нет противоречий.",
+    "warnings": [
+      "Рекомендуется обновить данные через 3 месяца для актуальности.",
+      "Добавить анализ влияния трендов на требования к навыкам и зарплатные ожидания."
+    ]
+  },
+  "logs": [
+    "Agent 1 completed successfully",
+    "Agent 2 completed successfully",
+    "Agent 3 completed successfully",
+    "Agent 4 completed successfully"
+  ]
+}
