@@ -17,7 +17,7 @@ class LLMClient:
         if self.provider == "yandex":
             self.folder_id = os.getenv("YANDEX_FOLDER_ID")
             self.api_key = os.getenv("YANDEX_API_KEY")
-            self.model = os.getenv("LLM_MODEL", "yandexgpt-5-lite/latest")
+            self.model = os.getenv("LLM_MODEL", "yandexgpt-5-pro/latest")
             self.base_url = "https://ai.api.cloud.yandex.net/v1"
 
             if not self.folder_id or not self.api_key:
